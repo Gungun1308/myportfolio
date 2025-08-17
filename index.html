@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gungun Gupta | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to right, #f9f9f9, #e6f0ff);
+      color: #333;
+      transition: all 0.3s ease-in-out;
+      overflow-x: hidden;
+    }
+
+    header {
+      text-align: center;
+      padding: 100px 20px 80px;
+      background: linear-gradient(135deg, #141e30, #243b55);
+      color: white;
+      position: relative;
+      animation: fadeInDown 1s ease-in-out;
+    }
+
+    header img.profile-pic {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 20px;
+      border: 4px solid #fca311;
+    }
+
+    @keyframes fadeInDown {
+      0% { opacity: 0; transform: translateY(-40px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    header h1 {
+      font-size: 3.8rem;
+      font-weight: 800;
+    }
+
+    header p {
+      font-size: 1.4rem;
+      color: #ddd;
+    }
+
+    nav {
+      background-color: #14213d;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    nav ul {
+      display: flex;
+      flex-wrap: wrap;
+      list-style: none;
+      padding: 15px;
+    }
+
+    nav ul li {
+      margin: 0 15px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #fca311;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: 60px auto;
+      background: white;
+      padding: 50px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      transition: all 0.3s;
+      animation: fadeInUp 1s ease-in-out;
+    }
+
+    @keyframes fadeInUp {
+      0% { opacity: 0; transform: translateY(40px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    section h2 {
+      font-size: 2.4rem;
+      color: #1b1f3b;
+      margin-bottom: 25px;
+      position: relative;
+    }
+
+    section h2::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 0;
+      width: 60px;
+      height: 4px;
+      background: #fca311;
+      border-radius: 2px;
+    }
+
+    .skills-list, .project-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .skills-list li {
+      list-style: none;
+      background: linear-gradient(135deg, #fca311, #ffba08);
+      color: white;
+      padding: 12px 22px;
+      border-radius: 30px;
+      font-weight: bold;
+      font-size: 1rem;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    }
+
+    .project-card {
+      background-color: #fdfdfd;
+      border-radius: 15px;
+      padding: 25px;
+      flex: 1 1 100%;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+    }
+
+    .project-card h3 {
+      margin-bottom: 10px;
+      color: #14213d;
+    }
+
+    .project-card a {
+      text-decoration: none;
+      color: #0077b6;
+      font-weight: 600;
+    }
+
+    .project-card a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-info p {
+      font-size: 1.1rem;
+      margin: 10px 0;
+    }
+
+    .contact-info a {
+      color: #fca311;
+      text-decoration: none;
+    }
+
+    .contact-info a:hover {
+      text-decoration: underline;
+    }
+
+    .resume-download {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    .resume-download a {
+      background: #fca311;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      transition: background 0.3s;
+    }
+
+    .resume-download a:hover {
+      background: #e59500;
+    }
+
+    form {
+      margin-top: 30px;
+    }
+
+    form input, form textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+
+    form button {
+      padding: 12px 25px;
+      background: #fca311;
+      color: white;
+      border: none;
+      border-radius: 30px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    form button:hover {
+      background: #e59500;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background-color: #1b1f3b;
+      color: white;
+    }
+
+    @media screen and (max-width: 768px) {
+      header h1 {
+        font-size: 2.5rem;
+      }
+
+      section {
+        padding: 30px;
+      }
+
+      .skills-list li, .project-card {
+        flex: 1 1 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="gungun-profile.jpg" alt="Profile Photo" class="profile-pic">
+    <h1>Gungun Gupta</h1>
+    <p>🚀 Full Stack Developer | MERN Enthusiast | Creative Thinker</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>👋 Hi! I'm <strong>Gungun</strong>, a passionate  Hello! I am Gungun Gupta, a passionate developer with a knack for crafting elegant, efficient, and user-friendly web experiences. I specialize in full-stack development and love building impactful applications that solve real-world problems. Let's build the future together!</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul class="skills-list">
+      <li>C</li>
+      <li>HTML5</li>
+      <li>CSS3</li>
+      <li>JavaScript</li>
+      <li>React.js</li>
+      <li>Node.js</li>
+      <li>MongoDB</li>
+      <li>Express.js</li>
+      <li>Git & GitHub</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project-list">
+      <div class="project-card">
+        <h3>🎯 Quiz Platform</h3>
+        <p>An advanced MERN-based quiz platform with timer, leaderboard, analytics & admin panel. Designed for educational institutions to conduct fair and engaging assessments.</p>
+        <a href="https://github.com/your-username/quiz-platform" target="_blank">🔗 View on GitHub</a>
+      </div>
+      <div class="project-card">
+        <h3>🌐 Personal Portfolio</h3>
+        <p>A stunning and responsive portfolio site to showcase your skills and projects. Built using modern HTML, CSS, and JavaScript.</p>
+        <a href="#">✨ You're viewing it!</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact-info">
+      <p><i class="fas fa-envelope"></i> Email: <a href="mailto:guptagungun1308@gmail.com">guptagungun1308@gmail.com</a></p>
+      <p><i class="fab fa-github"></i> GitHub: <a href="https://github.com/gungungupta1308" target="_blank"><github class="com">
+    gungungupta1308</a></p>
+      <p><i class="fab fa-linkedin"></i> LinkedIn: <a href="https://linkedin.com/in/gungun-gupta-78700a219" target="_blank">linkedin.com/in/gungun-gupta</a></p>
+    </div>
+
+    <!-- ✅ Contact Form -->
+    <form action="https://formspree.io/f/your-form-id" method="POST">
+      <label for="name">Your Name</label><br>
+      <input type="text" name="name" id="name" required>
+
+      <label for="email">Your Email</label><br>
+      <input type="email" name="email" id="email" required>
+
+      <label for="message">Message</label><br>
+      <textarea name="message" id="message" rows="5" required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+
+    <div class="resume-download">
+      <a href="Gungun_Resume.pdf" target="_blank"><i class="fas fa-file-download"></i> Download Resume</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Gungun Gupta | Designed with 💖 and JavaScript.</p>
+  </footer>
+</body>
+</html>
